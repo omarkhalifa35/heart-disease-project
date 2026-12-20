@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.pytest_cache/
+.ipynb_checkpoints/
+# the dataset is not committed (download it from Kaggle)
+data/raw/*.csv
+# artifacts: commit ONLY what the deployed apps need
+artifacts/*
+!artifacts/final_model.joblib
+!artifacts/run_summary.json
+reports/pipeline.log

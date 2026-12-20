@@ -1,0 +1,9 @@
+,correlation
+AgeCategory,0.239
+GenHealth,-0.239
+DiffWalking,0.198
+Stroke,0.194
+Diabetic_Yes,0.18
+PhysicalHealth,0.167
+KidneyDisease,0.144
+Smoking,0.104

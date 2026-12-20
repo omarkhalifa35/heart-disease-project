@@ -1,0 +1,17 @@
+feature,value,pct_heart_disease,n
+ChronicCount,0.0,5.1,155661
+ChronicCount,1.0,12.3,66425
+ChronicCount,2.0,25.9,15730
+ChronicCount,3.0,42.3,3101
+ChronicCount,4.0,57.0,428
+ChronicCount,5.0,75.0,28
+RiskBehaviors,0.0,5.7,105694
+RiskBehaviors,1.0,10.5,98023
+RiskBehaviors,2.0,14.8,35140
+RiskBehaviors,3.0,11.5,2516
+BMI_Category,0.0,8.1,4035
+BMI_Category,1.0,6.9,72796
+BMI_Category,2.0,9.4,84301
+BMI_Category,3.0,10.7,80241
+Sleep_Abnormal,0.0,8.3,208157
+Sleep_Abnormal,1.0,13.5,33216

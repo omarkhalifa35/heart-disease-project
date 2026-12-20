@@ -1,0 +1,17 @@
+# Python 3.10+ (developed on 3.12)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+imbalanced-learn>=0.11
+joblib>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+reportlab>=4.0          # PDF report
+fastapi>=0.110          # API
+uvicorn[standard]>=0.27
+pydantic>=2.0
+streamlit>=1.30         # web app
+pytest>=7.0             # tests
+httpx>=0.25
+# xgboost>=2.0          # optional: if installed it is added to the model comparison automatically

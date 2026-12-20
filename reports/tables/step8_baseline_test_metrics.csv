@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,f2,roc_auc,pr_auc,strategy
+Hist Gradient Boosting,0.7351,0.22463,0.78797,0.3496,0.52476,0.83452,0.34559,class_weight
+Random Forest,0.75184,0.23282,0.76101,0.35655,0.52348,0.83356,0.34498,class_weight
+Logistic Regression,0.73926,0.22602,0.77788,0.35026,0.52265,0.83275,0.34569,class_weight

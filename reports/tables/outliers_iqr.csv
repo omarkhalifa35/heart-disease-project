@@ -1,0 +1,3 @@
+feature,lower_bound,upper_bound,n_outliers,pct_outliers,min,max,decision
+BMI,12.59,43.1,7077,2.93,12.08,94.85,kept
+SleepTime,3.0,11.0,3593,1.49,1.0,24.0,kept

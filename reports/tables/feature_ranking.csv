@@ -1,0 +1,30 @@
+,abs_corr_target,MI,RF_importance,selected
+Age_x_GenHealth,0.32853,0.04869,0.28365,True
+AgeCategory,0.23944,0.03432,0.24468,True
+GenHealth,0.23936,0.02732,0.10608,True
+ChronicCount,0.24042,0.02162,0.07962,True
+DiffWalking,0.19796,0.01462,0.0456,True
+Sex,0.07386,0.00316,0.03948,True
+PhysicalHealth,0.1672,0.01234,0.03642,True
+Stroke,0.19439,0.01061,0.03306,True
+Diabetic_Yes,0.18045,0.01282,0.03136,True
+BMI,0.04727,0.00134,0.01395,True
+Smoking,0.10376,0.00544,0.01348,True
+BadDays_Total,0.11759,0.00712,0.01255,True
+RiskBehaviors,0.11046,0.00679,0.01089,True
+KidneyDisease,0.14407,0.006,0.00828,True
+MentalHealth,0.02094,0.0,0.00711,True
+Race_White,0.05001,0.00116,0.00631,True
+SleepTime,0.01033,0.00374,0.00491,True
+SkinCancer,0.08957,0.00361,0.00409,True
+Asthma,0.03518,0.00045,0.00388,True
+BMI_Category,0.05058,0.00159,0.00322,True
+PhysicalActivity,0.09397,0.00423,0.00298,True
+Sleep_Abnormal,0.06229,0.00159,0.00252,True
+Race_Hispanic,0.04196,0.00083,0.00191,False
+AlcoholDrinking,0.03535,0.00061,0.00151,False
+Race_Black,0.01559,8e-05,0.00147,False
+Race_Asian,0.03361,0.00086,0.00045,False
+Race_Other,0.00449,0.0,0.00034,False
+"Diabetic_No, borderline diabetes",0.0131,0.00013,0.00015,False
+Diabetic_Yes (during pregnancy),0.01568,0.00012,4e-05,False

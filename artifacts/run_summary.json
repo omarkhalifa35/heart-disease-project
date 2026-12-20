@@ -1,0 +1,457 @@
+{
+  "created": "2026-12-20T23:20:10",
+  "sklearn_version": "1.10.0",
+  "settings": {
+    "cv_folds": 3,
+    "rf_trees": 150,
+    "mi_rows": 60000,
+    "tune_iter": 12,
+    "tune_rows": 80000,
+    "tune_cv": 3,
+    "perm_rows": 10000,
+    "threshold_beta": 2.0
+  },
+  "cleaning": {
+    "rows_raw": 319795,
+    "columns": 18,
+    "missing_values_found": 0,
+    "rows_dropped_missing": 0,
+    "duplicates_found": 18078,
+    "rows_dropped_duplicates": 18078,
+    "wrong_values_found": 0,
+    "rows_final": 301717,
+    "positive_rate_pct": 9.04
+  },
+  "split": {
+    "train": 241373,
+    "test": 60344,
+    "n_features": 17
+  },
+  "outliers": {
+    "0": {
+      "feature": "BMI",
+      "lower_bound": 12.59,
+      "upper_bound": 43.1,
+      "n_outliers": 7077,
+      "pct_outliers": 2.93,
+      "min": 12.08,
+      "max": 94.85,
+      "decision": "kept"
+    },
+    "1": {
+      "feature": "SleepTime",
+      "lower_bound": 3.0,
+      "upper_bound": 11.0,
+      "n_outliers": 3593,
+      "pct_outliers": 1.49,
+      "min": 1.0,
+      "max": 24.0,
+      "decision": "kept"
+    }
+  },
+  "eda": {
+    "numeric_summary": {
+      "BMI": {
+        "count": 241373.0,
+        "mean": 28.44,
+        "std": 6.47,
+        "min": 12.08,
+        "25%": 24.03,
+        "50%": 27.41,
+        "75%": 31.66,
+        "max": 94.85,
+        "skew": 1.3,
+        "kurtosis": 3.73,
+        "pct_zeros": 0.0
+      },
+      "PhysicalHealth": {
+        "count": 241373.0,
+        "mean": 3.58,
+        "std": 8.16,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 2.0,
+        "max": 30.0,
+        "skew": 2.5,
+        "kurtosis": 4.94,
+        "pct_zeros": 69.2
+      },
+      "MentalHealth": {
+        "count": 241373.0,
+        "mean": 4.12,
+        "std": 8.14,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 4.0,
+        "max": 30.0,
+        "skew": 2.24,
+        "kurtosis": 3.94,
+        "pct_zeros": 62.3
+      },
+      "SleepTime": {
+        "count": 241373.0,
+        "mean": 7.08,
+        "std": 1.46,
+        "min": 1.0,
+        "25%": 6.0,
+        "50%": 7.0,
+        "75%": 8.0,
+        "max": 24.0,
+        "skew": 0.69,
+        "kurtosis": 7.64,
+        "pct_zeros": 0.0
+      }
+    },
+    "class_balance_pct": {
+      "no": 90.96,
+      "yes": 9.04
+    },
+    "imbalance_ratio": 10.1,
+    "top_correlations": {
+      "AgeCategory": 0.239,
+      "GenHealth": -0.239,
+      "DiffWalking": 0.198,
+      "Stroke": 0.194,
+      "Diabetic_Yes": 0.18,
+      "PhysicalHealth": 0.167,
+      "KidneyDisease": 0.144,
+      "Smoking": 0.104
+    }
+  },
+  "n_features_before_selection": 29,
+  "feature_selection": {
+    "selected": [
+      "Smoking",
+      "Stroke",
+      "DiffWalking",
+      "PhysicalActivity",
+      "Asthma",
+      "KidneyDisease",
+      "SkinCancer",
+      "Sex",
+      "AgeCategory",
+      "GenHealth",
+      "Race_White",
+      "Diabetic_Yes",
+      "BMI",
+      "PhysicalHealth",
+      "MentalHealth",
+      "SleepTime",
+      "BadDays_Total",
+      "ChronicCount",
+      "RiskBehaviors",
+      "BMI_Category",
+      "Age_x_GenHealth",
+      "Sleep_Abnormal"
+    ],
+    "dropped": {
+      "Race_Hispanic": "weak in both Mutual Information and RF importance",
+      "AlcoholDrinking": "weak in both Mutual Information and RF importance",
+      "Race_Black": "weak in both Mutual Information and RF importance",
+      "Race_Asian": "weak in both Mutual Information and RF importance",
+      "Race_Other": "weak in both Mutual Information and RF importance",
+      "Diabetic_No, borderline diabetes": "weak in both Mutual Information and RF importance",
+      "Diabetic_Yes (during pregnancy)": "weak in both Mutual Information and RF importance"
+    },
+    "pca_n95": 7,
+    "pca_total": 22,
+    "pca_used": false,
+    "pca_would_help": true,
+    "high_corr_pairs": {}
+  },
+  "final_features": [
+    "Smoking",
+    "Stroke",
+    "DiffWalking",
+    "PhysicalActivity",
+    "Asthma",
+    "KidneyDisease",
+    "SkinCancer",
+    "Sex",
+    "AgeCategory",
+    "GenHealth",
+    "Race_White",
+    "Diabetic_Yes",
+    "BMI",
+    "PhysicalHealth",
+    "MentalHealth",
+    "SleepTime",
+    "BadDays_Total",
+    "ChronicCount",
+    "RiskBehaviors",
+    "BMI_Category",
+    "Age_x_GenHealth",
+    "Sleep_Abnormal"
+  ],
+  "cv_results": {
+    "0": {
+      "model": "Logistic Regression",
+      "strategy": "class_weight",
+      "accuracy": 0.74022,
+      "precision": 0.22757,
+      "recall": 0.78312,
+      "f1": 0.35265,
+      "roc_auc": 0.83667,
+      "pr_auc": 0.35003,
+      "time_s": 5.8
+    },
+    "1": {
+      "model": "Random Forest",
+      "strategy": "class_weight",
+      "accuracy": 0.7562,
+      "precision": 0.23673,
+      "recall": 0.76345,
+      "f1": 0.36139,
+      "roc_auc": 0.83697,
+      "pr_auc": 0.34849,
+      "time_s": 16.7
+    },
+    "2": {
+      "model": "Hist Gradient Boosting",
+      "strategy": "class_weight",
+      "accuracy": 0.73902,
+      "precision": 0.22741,
+      "recall": 0.78756,
+      "f1": 0.35291,
+      "roc_auc": 0.83667,
+      "pr_auc": 0.34931,
+      "time_s": 15.0
+    },
+    "3": {
+      "model": "Logistic Regression",
+      "strategy": "oversampling",
+      "accuracy": 0.7402,
+      "precision": 0.22753,
+      "recall": 0.78298,
+      "f1": 0.35259,
+      "roc_auc": 0.83666,
+      "pr_auc": 0.34991,
+      "time_s": 9.1
+    },
+    "4": {
+      "model": "Random Forest",
+      "strategy": "oversampling",
+      "accuracy": 0.7341,
+      "precision": 0.22499,
+      "recall": 0.79467,
+      "f1": 0.35069,
+      "roc_auc": 0.83715,
+      "pr_auc": 0.34961,
+      "time_s": 23.9
+    },
+    "5": {
+      "model": "Hist Gradient Boosting",
+      "strategy": "oversampling",
+      "accuracy": 0.73882,
+      "precision": 0.2267,
+      "recall": 0.78403,
+      "f1": 0.3517,
+      "roc_auc": 0.83572,
+      "pr_auc": 0.34675,
+      "time_s": 18.8
+    },
+    "6": {
+      "model": "Logistic Regression",
+      "strategy": "undersampling",
+      "accuracy": 0.73913,
+      "precision": 0.22685,
+      "recall": 0.78367,
+      "f1": 0.35185,
+      "roc_auc": 0.83636,
+      "pr_auc": 0.34933,
+      "time_s": 1.3
+    },
+    "7": {
+      "model": "Random Forest",
+      "strategy": "undersampling",
+      "accuracy": 0.71712,
+      "precision": 0.2159,
+      "recall": 0.80962,
+      "f1": 0.34089,
+      "roc_auc": 0.83524,
+      "pr_auc": 0.34233,
+      "time_s": 5.8
+    },
+    "8": {
+      "model": "Hist Gradient Boosting",
+      "strategy": "undersampling",
+      "accuracy": 0.72437,
+      "precision": 0.21883,
+      "recall": 0.79793,
+      "f1": 0.34347,
+      "roc_auc": 0.83293,
+      "pr_auc": 0.3325,
+      "time_s": 7.2
+    }
+  },
+  "best_per_model": {
+    "Random Forest": {
+      "strategy": "class_weight",
+      "accuracy": 0.7562,
+      "precision": 0.23673,
+      "recall": 0.76345,
+      "f1": 0.36139,
+      "roc_auc": 0.83697,
+      "pr_auc": 0.34849,
+      "time_s": 16.7
+    },
+    "Logistic Regression": {
+      "strategy": "class_weight",
+      "accuracy": 0.74022,
+      "precision": 0.22757,
+      "recall": 0.78312,
+      "f1": 0.35265,
+      "roc_auc": 0.83667,
+      "pr_auc": 0.35003,
+      "time_s": 5.8
+    },
+    "Hist Gradient Boosting": {
+      "strategy": "class_weight",
+      "accuracy": 0.73902,
+      "precision": 0.22741,
+      "recall": 0.78756,
+      "f1": 0.35291,
+      "roc_auc": 0.83667,
+      "pr_auc": 0.34931,
+      "time_s": 15.0
+    }
+  },
+  "step8_baseline_test": {
+    "Hist Gradient Boosting": {
+      "accuracy": 0.7351,
+      "precision": 0.22463,
+      "recall": 0.78797,
+      "f1": 0.3496,
+      "f2": 0.52476,
+      "roc_auc": 0.83452,
+      "pr_auc": 0.34559,
+      "strategy": "class_weight"
+    },
+    "Random Forest": {
+      "accuracy": 0.75184,
+      "precision": 0.23282,
+      "recall": 0.76101,
+      "f1": 0.35655,
+      "f2": 0.52348,
+      "roc_auc": 0.83356,
+      "pr_auc": 0.34498,
+      "strategy": "class_weight"
+    },
+    "Logistic Regression": {
+      "accuracy": 0.73926,
+      "precision": 0.22602,
+      "recall": 0.77788,
+      "f1": 0.35026,
+      "f2": 0.52265,
+      "roc_auc": 0.83275,
+      "pr_auc": 0.34569,
+      "strategy": "class_weight"
+    }
+  },
+  "tuning": {
+    "Random Forest": {
+      "strategy": "class_weight",
+      "baseline_cv_roc_auc": 0.83473,
+      "tuned_cv_roc_auc": 0.83522,
+      "used": "tuned",
+      "best_params": "{'max_depth': 12, 'max_features': 'sqrt', 'min_samples_leaf': 19, 'n_estimators': 206}"
+    },
+    "Logistic Regression": {
+      "strategy": "class_weight",
+      "baseline_cv_roc_auc": 0.83527,
+      "tuned_cv_roc_auc": 0.83528,
+      "used": "tuned",
+      "best_params": "{'C': 0.07459}"
+    }
+  },
+  "top2": [
+    "Random Forest",
+    "Logistic Regression"
+  ],
+  "step9_tuned_test": {
+    "Random Forest": {
+      "accuracy": 0.75225,
+      "precision": 0.2329,
+      "recall": 0.75954,
+      "f1": 0.35649,
+      "f2": 0.52301,
+      "roc_auc": 0.83358,
+      "pr_auc": 0.34593,
+      "strategy": "class_weight"
+    },
+    "Logistic Regression": {
+      "accuracy": 0.73921,
+      "precision": 0.22604,
+      "recall": 0.77825,
+      "f1": 0.35033,
+      "f2": 0.52281,
+      "roc_auc": 0.83274,
+      "pr_auc": 0.34572,
+      "strategy": "class_weight"
+    }
+  },
+  "best_model": "Logistic Regression",
+  "best_strategy": "class_weight",
+  "best_params": {
+    "C": 0.07459
+  },
+  "threshold": 0.542075335160496,
+  "final_comparison": {
+    "threshold 0.5": {
+      "accuracy": 0.73921,
+      "precision": 0.22604,
+      "recall": 0.77825,
+      "f1": 0.35033,
+      "f2": 0.52281,
+      "roc_auc": 0.83274,
+      "pr_auc": 0.34572
+    },
+    "threshold 0.54": {
+      "accuracy": 0.76816,
+      "precision": 0.24205,
+      "recall": 0.73478,
+      "f1": 0.36415,
+      "f2": 0.52219,
+      "roc_auc": 0.83274,
+      "pr_auc": 0.34572
+    }
+  },
+  "final_report_text": "                  precision    recall  f1-score   support\n\nNo heart disease       0.97      0.77      0.86     54892\n   Heart disease       0.24      0.73      0.36      5452\n\n        accuracy                           0.77     60344\n       macro avg       0.60      0.75      0.61     60344\n    weighted avg       0.90      0.77      0.81     60344\n",
+  "final_metrics": {
+    "accuracy": 0.7681625348004772,
+    "precision": 0.24205438066465257,
+    "recall": 0.7347762289068231,
+    "f1": 0.36414871375329516,
+    "f2": 0.5221857239689244,
+    "roc_auc": 0.8327398454105759,
+    "pr_auc": 0.3457150463369335
+  },
+  "permutation_importance": {
+    "AgeCategory": 0.17555,
+    "GenHealth": 0.07411,
+    "Sex": 0.02229,
+    "ChronicCount": 0.01313,
+    "Smoking": 0.01145,
+    "BadDays_Total": 0.00543,
+    "RiskBehaviors": 0.00522,
+    "Age_x_GenHealth": 0.0034,
+    "MentalHealth": 0.00204,
+    "PhysicalHealth": 0.00203,
+    "Stroke": 0.00186,
+    "DiffWalking": 0.00108,
+    "Asthma": 0.00092,
+    "SkinCancer": 0.00079,
+    "Race_White": 0.00057,
+    "BMI_Category": 0.00037,
+    "SleepTime": 0.0003,
+    "KidneyDisease": 0.00016,
+    "PhysicalActivity": 0.00014,
+    "Sleep_Abnormal": 0.00011,
+    "BMI": 2e-05,
+    "Diabetic_Yes": -2e-05
+  },
+  "bundle_size_mb": 0.0,
+  "runtime_min": 5.1
+}

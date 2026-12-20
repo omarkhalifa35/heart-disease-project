@@ -1,0 +1,14 @@
+,count,unique,top,freq
+Smoking,241373,2,No,139687
+AlcoholDrinking,241373,2,No,224144
+Stroke,241373,2,No,231679
+DiffWalking,241373,2,No,205787
+PhysicalActivity,241373,2,Yes,184437
+Asthma,241373,2,No,207243
+KidneyDisease,241373,2,No,231920
+SkinCancer,241373,2,No,217926
+Sex,241373,2,Female,127570
+AgeCategory,241373,13,65-69,25341
+GenHealth,241373,5,Very good,83739
+Race,241373,6,White,182199
+Diabetic,241373,4,No,201567

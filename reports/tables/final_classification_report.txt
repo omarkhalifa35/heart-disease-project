@@ -1,0 +1,8 @@
+                  precision    recall  f1-score   support
+
+No heart disease       0.97      0.77      0.86     54892
+   Heart disease       0.24      0.73      0.36      5452
+
+        accuracy                           0.77     60344
+       macro avg       0.60      0.75      0.61     60344
+    weighted avg       0.90      0.77      0.81     60344
